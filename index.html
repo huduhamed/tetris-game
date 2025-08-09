@@ -1,0 +1,38 @@
+<!DOCTYPE html>
+<html lang="en">
+	<head>
+		<meta charset="utf-8" />
+		<meta name="viewport" content="width=device-width,initial-scale=1" />
+		<title>Tetris — ES Modules</title>
+		<link rel="stylesheet" href="index.css" />
+	</head>
+	<body>
+		<div class="wrap">
+			<!-- sain -->
+			<canvas id="tetris"></canvas>
+			<div class="hud">
+				<div class="panel">
+					<h1>TETRIS (Canvas)</h1>
+					<!-- score display -->
+					<div class="score">Score: <span id="score">0</span></div>
+					<!-- lines & level display -->
+					<div>Lines: <span id="lines">0</span> Level: <span id="level">1</span></div>
+					<!-- next piece preview -->
+					<div style="margin-top: 12px">Next:</div>
+					<canvas id="next" class="mini"></canvas>
+					<!-- hold piece -->
+					<div style="margin-top: 10px">Hold:</div>
+					<canvas id="hold" class="mini"></canvas>
+					<!-- controls instructions -->
+					<p class="controls">
+						Controls: ← → move • ↑ rotate • ↓ soft drop • Space hard drop • C hold • P pause • R
+						restart
+					</p>
+					<!-- restart button -->
+					<button id="restart">Restart</button>
+				</div>
+			</div>
+		</div>
+		<script type="module" src="./index.js" defer></script>
+	</body>
+</html>
